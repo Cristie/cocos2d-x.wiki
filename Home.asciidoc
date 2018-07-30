@@ -1,1 +1,1 @@
-Welcome to the cocos2d-x wiki!
+Welcome to the https://github.com/Cristie/cocos2d-x[cocos2d-x] Wiki.
