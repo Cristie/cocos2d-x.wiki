@@ -1,3 +1,3 @@
 Welcome to the https://github.com/Cristie/cocos2d-x[cocos2d-x] Wiki.
 
-https://discuss.cocos2d-x.org/u/Cristie/[Cristie on Cocos2d Forums]
+https://discuss.cocos2d-x.org/u/Cristie/[Cristie on Cocos2d-x Forums]
